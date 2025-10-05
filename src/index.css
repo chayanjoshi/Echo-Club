@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+    background: linear-gradient(135deg, #021526, #03346E, #6EACDA);
+  -moz-osx-font-smoothing: grayscale;
+}
+
